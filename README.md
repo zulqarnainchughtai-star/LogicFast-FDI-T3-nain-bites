@@ -131,6 +131,12 @@ nain-bites/
 │
 └── SUBMISSION_NOTE.md
 ```
+## Live Demo
+
+The Nain Bites website is hosted on GitHub Pages.
+
+**Live Website:**  
+[Visit Nain Bites](https://zulqarnainchughtai-star.github.io/LogicFast-FDI-T3-nain-bites/)
 
 ## Learning Outcomes
 
