@@ -206,7 +206,22 @@ main > section h2 {
 }
 
 
-/* 7. Footer */
+/* 7. Opening Hours */
+/*================================*/
+
+#hours ul {
+    list-style: none;
+    padding: 0;
+    max-width: 500px;
+}
+
+#hours li {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--accent);
+}
+
+
+/* 8. Footer */
 /*================================*/
 
 footer {
