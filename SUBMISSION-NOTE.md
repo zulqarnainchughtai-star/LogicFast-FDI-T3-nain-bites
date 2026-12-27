@@ -92,6 +92,13 @@ Along with the required Grid and Flexbox implementation, I made several improvem
 - Kept the HTML semantic and the CSS organized using reusable variables.
 - Used consistent typography, spacing, and colours throughout the website.
 
+## Live Demo
+
+The Nain Bites website is hosted on GitHub Pages.
+
+**Live Website:**  
+[Visit Nain Bites](https://zulqarnainchughtai-star.github.io/LogicFast-FDI-T3-nain-bites/)
+
 ## 5. Improvements Based on Task 1 and Task 2 Feedback
 
 I also considered the feedback from my previous internship tasks and applied relevant improvements.
