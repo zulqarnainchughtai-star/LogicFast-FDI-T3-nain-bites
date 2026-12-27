@@ -18,10 +18,10 @@
     --nav-size: 15px;
 
     /* Common spacing */
-    --small-space: 12px;
+    --small-space: 10px;
     --medium-space: 20px;
-    --large-space: 32px;
-    --section-padding: 48px;
+    --large-space: 40px;
+    --section-padding: 50px;
 
 }
 
@@ -35,10 +35,14 @@
 
 body {
     margin: 0;
+    padding: 0;
+
     background-color: var(--neutral);
     color: var(--primary);
+
     font-family: var(--font);
     font-size: var(--body-size);
+
     line-height: 1.6;
 }
 
@@ -70,11 +74,9 @@ header .branding {
 .logo img {
     width: 65px;
     object-fit: contain;
-    display: block;
 }
 
 header .branding p {
-    margin: 0;
     font-size: 24px;
     font-weight: bold;
 }
@@ -89,6 +91,7 @@ nav ul {
 
 nav a {
     color: var(--neutral);
+
     font-size: var(--nav-size);
     text-decoration: none;
     font-weight: bold;
@@ -113,7 +116,9 @@ nav a:hover {
 /* Main heading */
 #home h1 {
     max-width: 750px;
-    margin-bottom: var(--medium-space);
+
+    margin-bottom: var(--large-space);
+
     font-size: var(--heading-size);
     line-height: 1.2;
 }
@@ -128,11 +133,15 @@ nav a:hover {
 /* Menu button */
 #home button {
     padding: 14px 24px;
+
     border: none;
     border-radius: 5px;
+
     background-color: var(--accent);
+
     font-size: 16px;
     font-weight: bold;
+    
     cursor: pointer;
 }
 
@@ -161,19 +170,40 @@ main > section h2 {
 /*================================*/
 
 .menu-card img {
-    height: 300px;
+    height: 350px;
     width: 100%;
     object-fit: cover;
-
-    border-radius: 8px;
 }
 
+/* Grid layout for menu items */
 .menu-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 24px;
 }
 
+/* Menu Card Styling */
+.menu-card {
+    display: flex;
+    flex-direction: column;
+
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+
+    overflow: hidden;
+}
+
+.card-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+
+    padding: var(--medium-space);
+}
+
+.card-bottom {
+    margin-top: auto;
+}
 
 
 /* 7. Footer */
