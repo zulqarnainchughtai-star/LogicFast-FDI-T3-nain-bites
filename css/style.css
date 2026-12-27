@@ -51,15 +51,11 @@ header {
     justify-content: space-between;
     align-items: center;
 
-    position: sticky;
-    top: 0;
-
     padding: var(--medium-space) 40px;
 
     background-color: var(--primary);
     color: var(--neutral);
     
-    border-bottom: 1px solid var(--accent);
 }
 
 /* Restaurant name */
