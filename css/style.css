@@ -131,7 +131,7 @@ nav a:hover {
 }
 
 /* Menu button */
-#home button {
+.hero-button {
     padding: 14px 24px;
 
     border: none;
@@ -145,9 +145,13 @@ nav a:hover {
     cursor: pointer;
 }
 
-#home button a {
+.hero-button a {
     color: var(--neutral);
     text-decoration: none;
+}
+
+.hero-button:hover {
+    opacity: 0.9;
 }
 
 
@@ -170,7 +174,7 @@ main > section h2 {
 /*================================*/
 
 .menu-card img {
-    height: 350px;
+    height: 250px;
     width: 100%;
     object-fit: cover;
 }
@@ -202,7 +206,10 @@ main > section h2 {
 }
 
 .card-bottom {
+
     margin-top: auto;
+    padding-top: var(--medium-space);
+
 }
 
 
